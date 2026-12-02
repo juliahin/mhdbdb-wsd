@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-03",
+ "abgerufen": "2026-12-02",
  "issues": [
   {
    "nummer": 92,
@@ -30,7 +30,7 @@
     "auto:blocked",
     "effort:large",
     "ingest",
-    "wait:extern"
+    "wait:kzw"
    ]
   },
   {
@@ -38,10 +38,9 @@
    "titel": "Ingest: Weingrüße (Silvan Wagner, Uni Bayreuth) — kleinepische Texte",
    "labels": [
     "area:data",
-    "auto:blocked",
+    "auto:pair",
     "effort:large",
-    "ingest",
-    "wait:kzw"
+    "ingest"
    ]
   },
   {
@@ -92,7 +91,7 @@
    "titel": "Ingest-Kandidaten (Sammel): Lyrik und Spruchdichtung aus dem Legacy-Archiv",
    "labels": [
     "area:data",
-    "auto:checkin",
+    "auto:pair",
     "effort:large",
     "ingest"
    ]
@@ -113,7 +112,7 @@
    "titel": "Ingest-Kandidaten (Sammel): Prosa, Chroniken und Fachtexte aus dem Legacy-Archiv, plus FnhdC-Lizenzsperre",
    "labels": [
     "area:data",
-    "auto:checkin",
+    "auto:pair",
     "effort:large",
     "ingest"
    ]
@@ -151,19 +150,83 @@
    ]
   },
   {
-   "nummer": 495,
-   "titel": "Gattung aus dem Textkopf eines Ingests landet nirgends: Abbildung aufs Werk festschreiben und prüfen",
+   "nummer": 651,
+   "titel": "Ingest-Kandidat: Greisenklage (Marco Heiles), 18 Transkriptionen",
    "labels": [
-    "area:pipeline",
+    "area:data",
     "auto:blocked",
-    "effort:small",
+    "effort:large",
     "ingest",
-    "wait:kzw"
+    "wait:extern"
    ]
   },
   {
-   "nummer": 651,
-   "titel": "Ingest-Kandidat: Greisenklage (Marco Heiles), 18 Transkriptionen",
+   "nummer": 710,
+   "titel": "Ingest-Desiderata aus dem Mantis-Projekt MHDBDB_TEXTE (2015 bis 2017): 38 Texte ohne Korpus-Zuordnung",
+   "labels": [
+    "area:data",
+    "auto:pair",
+    "effort:large",
+    "ingest"
+   ]
+  },
+  {
+   "nummer": 730,
+   "titel": "Ingest-Kandidat: Rontzier, Kunstbuch von mancherley Essen (Wolfenbüttel 1598), Transkription Ralf Vitasek",
+   "labels": [
+    "area:data",
+    "auto:blocked",
+    "effort:large",
+    "ingest",
+    "wait:extern"
+   ]
+  },
+  {
+   "nummer": 768,
+   "titel": "Phase 3: @corresp zuerst nach der genauen Form vergleichen, dann normalisiert (BRE und WZB)",
+   "labels": [
+    "area:data",
+    "auto:pair",
+    "effort:medium",
+    "ingest"
+   ]
+  },
+  {
+   "nummer": 769,
+   "titel": "Ingest-Kandidat: Historie von Simon zu Trient (Trient 1475, TEI-Edition Marco Heiles)",
+   "labels": [
+    "area:data",
+    "auto:blocked",
+    "effort:medium",
+    "ingest",
+    "wait:extern"
+   ]
+  },
+  {
+   "nummer": 770,
+   "titel": "Ingest-Kandidat: Würfelbuch für Liebende (Augsburg: Johann Blaubirer, 1480er), Edition Marco Heiles",
+   "labels": [
+    "area:data",
+    "auto:blocked",
+    "effort:large",
+    "ingest",
+    "wait:extern"
+   ]
+  },
+  {
+   "nummer": 771,
+   "titel": "Ingest-Kandidat: Würfelbuch „Der Morgenstern“ (Edition in der Dissertation von Marco Heiles)",
+   "labels": [
+    "area:data",
+    "auto:blocked",
+    "effort:large",
+    "ingest",
+    "wait:extern"
+   ]
+  },
+  {
+   "nummer": 772,
+   "titel": "Ingest-Kandidat: Liebeszauber aus München, BSB, Clm 671 (Sammlung Conrad Buitzruss, Heidelberg 1424), Edition Marco Heiles",
    "labels": [
     "area:data",
     "auto:blocked",
