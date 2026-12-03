@@ -1,7 +1,10 @@
 # Informationsblatt und Absprache zur Doppelannotation (WSD-Goldstandard)
 
-**Entwurf vom 2026-11-20**, noch nicht von Julia Hintersteiner gegengelesen. Stellen mit **[offen: …]** sind
-vor der Weitergabe zu füllen. Das Blatt ersetzt die im DMP (Abschnitt 4) vorgesehene Einwilligung: Die
+**Fassung vom 2026-11-20**, von Julia Hintersteiner gegengelesen und am 2026-12-03 in dieser Fassung von allen
+drei Beteiligten bestätigt (Abschnitt 9; bestätigt wurde der Text aus Commit `24e0865be`). Die Stellen mit
+**[offen: …]** waren bei der Bestätigung offen und sind es weiter; der Name der zweiten Person steht bewusst
+nicht in dieser öffentlichen Datei. Nach der Bestätigung geändert sind nur dieser Kopf, die Wahl in Abschnitt 7 und die
+Bestätigungen in Abschnitt 9. Das Blatt ersetzt die im DMP (Abschnitt 4) vorgesehene Einwilligung: Die
 annotierende Person arbeitet im Arbeitsauftrag ihrer Dienststelle, die Grundlage ist deshalb der Auftrag,
 nicht eine Einwilligung (Entscheidung Julia Hintersteiner, 2026-11-20). Es informiert, hält die Absprachen
 fest und wird von allen drei Beteiligten bestätigt.
@@ -91,7 +94,7 @@ unten betrifft deshalb vor allem, wie die Daten beschriftet sind, nicht ob sie z
 Wie die zweite Person in Publikation und Datensatz genannt wird, legen die Beteiligten gemeinsam fest:
 
 - [ ] Mitautorschaft am Datensatz bzw. am Ressourcenartikel zum Goldstandard
-- [ ] Nennung als Annotator:in im Datensatz (Zenodo, Datasheet) und in der Danksagung
+- [x] Nennung als Annotator:in im Datensatz (Zenodo, Datasheet) und in der Danksagung
 - [ ] anders: [offen]
 
 ## 8. Rechte
@@ -106,6 +109,6 @@ verantwortlich ist, wenn die Daten in die Dissertation an der Universität [offe
 
 | Wer | Was | Datum | Unterschrift oder Bestätigung per Mail |
 |---|---|---|---|
-| Katharina Zeppezauer-Wachauer | erteilt den Arbeitsauftrag nach Abschnitt 1 und ist mit Ablage, Veröffentlichung und Nennung nach Abschnitt 5 bis 7 einverstanden | | |
-| [offen: zweite Person] | hat das Blatt erhalten und gelesen; Kennung: [offen]; Nennung: Wahl in Abschnitt 7 | | |
-| Julia Hintersteiner | sagt die Behandlung nach Abschnitt 3 bis 6 zu | | |
+| Katharina Zeppezauer-Wachauer | erteilt den Arbeitsauftrag nach Abschnitt 1 und ist mit Ablage, Veröffentlichung und Nennung nach Abschnitt 5 bis 7 einverstanden | 2026-12-03 | Unterschrift |
+| [offen: zweite Person] | hat das Blatt erhalten und gelesen; Kennung: [offen]; Nennung: Wahl in Abschnitt 7 | 2026-12-03 | Bestätigung per Mail |
+| Julia Hintersteiner | sagt die Behandlung nach Abschnitt 3 bis 6 zu | 2026-12-03 | Unterschrift |

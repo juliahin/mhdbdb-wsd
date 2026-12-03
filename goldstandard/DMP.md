@@ -1,6 +1,6 @@
 # Datenmanagementplan: WSD-Goldstandard MHDBDB
 
-**Status:** Entwurf vom 2026-10-16 (Stand 2026-11-20: Abschnitt 4 auf Arbeitsauftrag und Informationsblatt umgestellt, A40; Stand 2026-11-16: Canary-String in Abschnitt 5 ohne Literaturzuschreibung). Gliederung nach den Kernanforderungen von Science Europe
+**Status:** Entwurf vom 2026-10-16 (Stand 2026-12-03: Abschnitt 4, Informationsblatt von allen drei Beteiligten bestätigt; Stand 2026-11-20: Abschnitt 4 auf Arbeitsauftrag und Informationsblatt umgestellt, A40; Stand 2026-11-16: Canary-String in Abschnitt 5 ohne Literaturzuschreibung). Gliederung nach den Kernanforderungen von Science Europe
 (*Practical Guide to the International Alignment of Research Data Management*), auf denen auch
 die DMP-Vorlage des FWF beruht.
 **Verantwortlich:** Julia Hintersteiner. Bezug: [PROTOKOLL.md](PROTOKOLL.md).
@@ -76,8 +76,8 @@ Rückgabe werden im privaten Repository festgehalten.
   Mitarbeiter:in der MHDBDB im Auftrag von Katharina Zeppezauer-Wachauer; gegenüber Vorgesetzten wäre
   eine Einwilligung kaum freiwillig (Entscheidung Julia Hintersteiner, 2026-11-20, A40 im Protokoll;
   Begründung der Hauptsitzung, nicht juristisch geprüft). Stattdessen gibt es ein Informationsblatt mit
-  Absprache ([INFOBLATT-ANNOTATION.md](INFOBLATT-ANNOTATION.md), Entwurf vom 2026-11-20, noch nicht
-  gegengelesen): Was protokolliert wird, wozu, wer es sieht, Ablage, Veröffentlichung und Nennung.
+  Absprache ([INFOBLATT-ANNOTATION.md](INFOBLATT-ANNOTATION.md), Fassung vom 2026-11-20, am 2026-12-03 von
+  allen drei Beteiligten bestätigt): Was protokolliert wird, wozu, wer es sieht, Ablage, Veröffentlichung und Nennung.
   Katharina bestätigt den Auftrag, die zweite Person bestätigt den Erhalt und wählt die Nennung, Julia
   sagt die Behandlung zu. **Zeitdaten:** Die Aufzeichnung bleibt (Prüfung auf Ermüdung und Drift,
   Protokoll Abschnitt 7, Schritt 4); zugesagt wird, sie nur gesammelt auszuwerten, nie zur
@@ -86,8 +86,10 @@ Rückgabe werden im privaten Repository festgehalten.
   Veröffentlichung wird die Kennung im Informationsblatt festgelegt). Bei nur zwei namentlich genannten Annotierenden
   schützt die Kennung kaum vor Zuordnung; das Informationsblatt sagt das offen, und die Wahl der
   Nennung liegt bei den Beteiligten. **[offen]** Bestätigung von Rechtsgrundlage und verantwortlicher
-  Stelle durch die Datenschutzstelle; Ablageweg der Rückgaben; Aufbewahrungsdauer; Nennung; die
-  Bestätigungen der drei Beteiligten.
+  Stelle durch die Datenschutzstelle; Ablageweg der Rückgaben; Aufbewahrungsdauer; Kennung für die
+  Veröffentlichung. **Bestätigt am 2026-12-03** (Protokoll, offener Punkt 14): Katharina den Auftrag, die
+  zweite Person den Erhalt mit der Nennung als Annotator:in im Datensatz und in der Danksagung, Julia die
+  Behandlung.
 - **LLM-Nutzung:** An LLM-Anbieter gehen nur Korpuskontexte und Bedeutungskarten, keine
   personenbezogenen Daten. Nutzungsbedingungen des Anbieters und Modellversion werden pro Lauf im
   Prompt-Log festgehalten.
